@@ -1,127 +1,125 @@
 <div align="center">
-
-<img src="assets/moonlit-banner.svg" alt="Moonlit mountain lake banner" width="100%" />
-
-# Barham Salahaddin
-
-### Java Backend Developer in Progress · Software Engineering Student
-
-*Building reliable software, one project at a time.*
-
-[![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)](https://www.java.com/)
-[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)](https://www.postgresql.org/)
-[![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)](https://git-scm.com/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/BarhamSlah)
-
+  <img src="assets/moonlit-banner.svg" width="100%" alt="Moonlit mountain lake — Barham Salahaddin" />
 </div>
-
----
-
-## 01 — About Me
-
-I'm a Software Engineering student focused on Java and backend development. I use GitHub to document what I learn, build practical projects, and improve my software engineering skills.
-
-- ☕ Learning and building with **Java**
-- 🗄️ Practicing **PostgreSQL** and SQL
-- 🧩 Developing my understanding of **Object-Oriented Design** and software engineering
-- 🎯 Working toward becoming a professional **Java Backend Developer**
-
-## 02 — Technical Toolkit
-
-<div align="center">
-
-[![My Skills](https://skillicons.dev/icons?i=java,postgres,git,github,idea,vscode&theme=dark)](https://skillicons.dev)
-
-</div>
-
-| Area | Current focus |
-|---|---|
-| Programming | Java, OOP, Collections, Exceptions |
-| Database | PostgreSQL, SQL fundamentals |
-| Developer tools | Git, GitHub, IntelliJ IDEA |
-| Engineering | Requirements, design, project structure |
-
-## 03 — Featured Projects
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="32%" valign="top">
 
-### 🏦 System Bank Account
+<h3>⭐ About Me</h3>
 
-A Java console banking application built to practice object-oriented programming and combine Java concepts in one project.
+I'm Barham Salahaddin, a Software Engineering student and Java enthusiast. I enjoy learning new technologies, solving problems, and building useful projects.
 
-**Focus:** Classes, encapsulation, enums, collections, validation, and account operations.
+My goal is to become a skilled **Java Backend Developer** and contribute to real-world software.
 
-[↗ View repository](https://github.com/BarhamSlah/System_Bank_Account)
+<br/>
+
+📍 Kurdistan – Iraq
+
+🎓 Software Engineering Student
+
+💻 Java Developer (in progress)
+
+<br/><br/>
+
+<div align="center">
+
+*Learn&nbsp; • &nbsp;Build&nbsp; • &nbsp;Improve*
+
+</div>
 
 </td>
-<td width="50%" valign="top">
+<td width="68%" valign="top">
 
-### 🗄️ PostgreSQL Learning
+<h3>🛠️ Technical Arsenal</h3>
 
-My learning repository for practicing SQL and understanding relational databases.
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=java,postgres,git,github,idea,vscode,linux&theme=dark" alt="Java, PostgreSQL, Git, GitHub, IntelliJ IDEA, VS Code, Linux" />
+</div>
 
-**Focus:** PostgreSQL fundamentals, queries, and database concepts.
+<h3>📂 Featured Projects</h3>
 
-[↗ View repository](https://github.com/BarhamSlah/PostgreSQL)
-
-</td>
-</tr>
+<table>
 <tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
-### 🧠 Software Engineering Learning
+<h4>🏦 System_Bank_Account</h4>
 
-A practical learning space for software engineering concepts and project thinking.
+Java · OOP · Collections
 
-**Focus:** Requirements, analysis, design, and development workflow.
+A console banking system built with Java.
 
-[↗ View repository](https://github.com/BarhamSlah/Software-Engineering-Learning)
+<a href="https://github.com/BarhamSlah/System_Bank_Account">↗ View Repository</a>
 
 </td>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
-### ☕ Java Learning
+<h4>🗄️ PostgreSQL Learning</h4>
 
-Notes and practice from my Java learning journey.
+SQL · Database
 
-**Focus:** Core Java, OOP, collections, and modern Java features.
+My notes and practice for PostgreSQL.
 
-[↗ Explore my repositories](https://github.com/BarhamSlah?tab=repositories)
+<a href="https://github.com/BarhamSlah/PostgreSQL">↗ View Repository</a>
+
+</td>
+<td width="34%" valign="top">
+
+<h4>⚙️ Software Engineering</h4>
+
+SE · Projects · Concepts
+
+Study notes and resources for Software Engineering.
+
+<a href="https://github.com/BarhamSlah/Software-Engineering-Learning">↗ View Repository</a>
 
 </td>
 </tr>
 </table>
 
-## 04 — GitHub Overview
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=BarhamSlah&show_icons=true&hide_border=true&bg_color=0D1117&title_color=E6B566&text_color=C9D1D9&icon_color=9B8CFF&rank_icon=github" alt="GitHub statistics" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=BarhamSlah&layout=compact&hide_border=true&bg_color=0D1117&title_color=E6B566&text_color=C9D1D9" alt="Most used languages" />
-
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=BarhamSlah&bg_color=0D1117&color=C9D1D9&line=9B8CFF&point=E6B566&area=true&hide_border=true" alt="Contribution activity graph" />
-
-</div>
-
-> Statistics are loaded dynamically from external services and may occasionally be unavailable.
-
-## 05 — What I'm Working Toward
-
-- Strengthen Java and backend development skills.
-- Become comfortable designing and building complete applications.
-- Improve database skills with PostgreSQL.
-- Build projects that demonstrate practical engineering knowledge.
+</td>
+</tr>
+</table>
 
 ---
 
+<table>
+<tr>
+<td width="46%" valign="top">
+
+<h3>📊 GitHub Stats</h3>
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=BarhamSlah&show_icons=true&hide_border=true&bg_color=0D1117&title_color=E6B566&text_color=C9D1D9&icon_color=4C8DFF&rank_icon=github" width="100%" alt="GitHub statistics" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=BarhamSlah&hide_border=true&background=0D1117&ring=E6B566&fire=E6B566&currStreakLabel=E6B566&sideLabels=C9D1D9&dates=8B949E" width="100%" alt="GitHub contribution streak" />
+</div>
+
+</td>
+<td width="27%" valign="top">
+
+<h3>🌐 Languages</h3>
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=BarhamSlah&layout=compact&hide_border=true&bg_color=0D1117&title_color=E6B566&text_color=C9D1D9" width="100%" alt="Most used languages" />
+</div>
+
+</td>
+<td width="27%" valign="top">
+
+<h3>🌙 Keep Going</h3>
+
+<img src="assets/midnight-quote.svg" width="100%" alt="Keep going. You're closer than you think." />
+
+</td>
+</tr>
+</table>
+
 <div align="center">
 
-### LEARN · BUILD · IMPROVE
+### LEARN&nbsp; • &nbsp;BUILD&nbsp; • &nbsp;IMPROVE
 
-*Dream big. Stay curious. Keep building.*
+*Dream big. Code better.*
 
-[![GitHub](https://img.shields.io/badge/Explore_my_repositories-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/BarhamSlah?tab=repositories)
+[![Explore repositories](https://img.shields.io/badge/Explore_My_Repositories-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/BarhamSlah?tab=repositories)
 
 </div>
