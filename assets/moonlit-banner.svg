@@ -1,27 +1,39 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="520" viewBox="0 0 1600 520">
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="430" viewBox="0 0 1600 430">
 <defs>
- <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#080b18"/><stop offset=".55" stop-color="#18213a"/><stop offset="1" stop-color="#070b14"/></linearGradient>
- <radialGradient id="glow"><stop stop-color="#f8dba0" stop-opacity=".65"/><stop offset="1" stop-color="#f8dba0" stop-opacity="0"/></radialGradient>
- <linearGradient id="moon" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff4d4"/><stop offset=".6" stop-color="#f4c879"/><stop offset="1" stop-color="#c78d43"/></linearGradient>
- <linearGradient id="water" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#26334a"/><stop offset="1" stop-color="#080d18"/></linearGradient>
- <filter id="blur"><feGaussianBlur stdDeviation="24"/></filter>
+ <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#050914"/><stop offset=".58" stop-color="#172239"/><stop offset="1" stop-color="#080d17"/></linearGradient>
+ <radialGradient id="moonGlow"><stop stop-color="#f8d99b" stop-opacity=".42"/><stop offset="1" stop-color="#f8d99b" stop-opacity="0"/></radialGradient>
+ <linearGradient id="moon" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff4d9"/><stop offset=".65" stop-color="#f0c77e"/><stop offset="1" stop-color="#c68c45"/></linearGradient>
+ <linearGradient id="water" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#25344b"/><stop offset="1" stop-color="#080d17"/></linearGradient>
+ <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101a2b" stop-opacity=".95"/><stop offset="1" stop-color="#080d17" stop-opacity=".9"/></linearGradient>
+ <filter id="blur"><feGaussianBlur stdDeviation="30"/></filter>
 </defs>
-<rect width="1600" height="520" fill="url(#sky)"/>
-<ellipse cx="1060" cy="220" rx="320" ry="180" fill="url(#glow)" filter="url(#blur)"/>
+<rect width="1600" height="430" fill="url(#sky)"/>
+<ellipse cx="1120" cy="170" rx="360" ry="210" fill="url(#moonGlow)" filter="url(#blur)"/>
 <g fill="#fff" opacity=".8">
- <circle cx="90" cy="68" r="2"/><circle cx="180" cy="120" r="1.5"/><circle cx="280" cy="54" r="1.5"/><circle cx="390" cy="102" r="2"/><circle cx="510" cy="48" r="1.3"/><circle cx="630" cy="90" r="1.5"/><circle cx="760" cy="44" r="2"/><circle cx="880" cy="100" r="1.2"/><circle cx="1190" cy="60" r="1.7"/><circle cx="1320" cy="110" r="1.3"/><circle cx="1450" cy="56" r="2"/><circle cx="1530" cy="142" r="1.2"/>
+<circle cx="78" cy="41" r="1"/><circle cx="275" cy="124" r="1.4"/><circle cx="472" cy="22" r="1.8"/><circle cx="669" cy="105" r="1"/><circle cx="866" cy="188" r="1.4"/><circle cx="1063" cy="86" r="1.8"/><circle cx="1260" cy="169" r="1"/><circle cx="1457" cy="67" r="1.4"/><circle cx="64" cy="150" r="1.8"/><circle cx="261" cy="48" r="1"/><circle cx="458" cy="131" r="1.4"/><circle cx="655" cy="29" r="1.8"/><circle cx="852" cy="112" r="1"/><circle cx="1049" cy="10" r="1.4"/><circle cx="1246" cy="93" r="1.8"/><circle cx="1443" cy="176" r="1"/><circle cx="50" cy="74" r="1.4"/><circle cx="247" cy="157" r="1.8"/><circle cx="444" cy="55" r="1"/><circle cx="641" cy="138" r="1.4"/><circle cx="838" cy="36" r="1.8"/><circle cx="1035" cy="119" r="1"/><circle cx="1232" cy="17" r="1.4"/><circle cx="1429" cy="100" r="1.8"/><circle cx="36" cy="183" r="1"/><circle cx="233" cy="81" r="1.4"/><circle cx="430" cy="164" r="1.8"/><circle cx="627" cy="62" r="1"/><circle cx="824" cy="145" r="1.4"/><circle cx="1021" cy="43" r="1.8"/><circle cx="1218" cy="126" r="1"/><circle cx="1415" cy="24" r="1.4"/><circle cx="22" cy="107" r="1.8"/><circle cx="219" cy="190" r="1"/><circle cx="416" cy="88" r="1.4"/><circle cx="613" cy="171" r="1.8"/><circle cx="810" cy="69" r="1"/><circle cx="1007" cy="152" r="1.4"/><circle cx="1204" cy="50" r="1.8"/><circle cx="1401" cy="133" r="1"/><circle cx="8" cy="31" r="1.4"/><circle cx="205" cy="114" r="1.8"/><circle cx="402" cy="12" r="1"/><circle cx="599" cy="95" r="1.4"/><circle cx="796" cy="178" r="1.8"/><circle cx="993" cy="76" r="1"/><circle cx="1190" cy="159" r="1.4"/><circle cx="1387" cy="57" r="1.8"/><circle cx="1584" cy="140" r="1"/><circle cx="191" cy="38" r="1.4"/><circle cx="388" cy="121" r="1.8"/><circle cx="585" cy="19" r="1"/><circle cx="782" cy="102" r="1.4"/><circle cx="979" cy="185" r="1.8"/><circle cx="1176" cy="83" r="1"/><circle cx="1373" cy="166" r="1.4"/><circle cx="1570" cy="64" r="1.8"/><circle cx="177" cy="147" r="1"/><circle cx="374" cy="45" r="1.4"/><circle cx="571" cy="128" r="1.8"/><circle cx="768" cy="26" r="1"/><circle cx="965" cy="109" r="1.4"/><circle cx="1162" cy="192" r="1.8"/><circle cx="1359" cy="90" r="1"/><circle cx="1556" cy="173" r="1.4"/><circle cx="163" cy="71" r="1.8"/><circle cx="360" cy="154" r="1"/><circle cx="557" cy="52" r="1.4"/><circle cx="754" cy="135" r="1.8"/><circle cx="951" cy="33" r="1"/><circle cx="1148" cy="116" r="1.4"/><circle cx="1345" cy="14" r="1.8"/><circle cx="1542" cy="97" r="1"/><circle cx="149" cy="180" r="1.4"/><circle cx="346" cy="78" r="1.8"/>
 </g>
-<circle cx="1080" cy="170" r="112" fill="url(#moon)"/>
-<circle cx="1134" cy="130" r="108" fill="#11182a"/>
-<path d="M0 300 L120 220 220 275 350 170 480 282 590 205 730 300 850 218 980 300 1100 190 1230 282 1360 205 1480 282 1600 220 V520 H0Z" fill="#111b2d"/>
-<path d="M0 344 L130 265 245 325 390 235 510 333 660 258 780 340 920 260 1060 335 1190 255 1320 330 1460 250 1600 325 V520 H0Z" fill="#090f1d"/>
-<path d="M0 352 Q400 338 800 354 T1600 350 V520 H0Z" fill="url(#water)"/>
-<path d="M1000 354 Q1080 360 1160 354 L1230 520 H930Z" fill="#f2c879" opacity=".14"/>
-<path d="M1030 354 Q1080 370 1130 354 M1010 380 Q1080 393 1150 380 M990 412 Q1080 427 1170 412 M970 448 Q1080 464 1190 448" fill="none" stroke="#e7bd76" stroke-opacity=".35" stroke-width="3"/>
-<g fill="#050a13"><path d="M40 350 l30 -90 30 90z M80 350 l28 -75 28 75z M1430 350 l32 -100 32 100z M1480 350 l25 -78 25 78z M1525 350 l30 -92 30 92z"/></g>
-<path d="M0 355 Q300 345 600 360 T1200 354 T1600 360" stroke="#b9c9db" stroke-opacity=".3" fill="none" stroke-width="2"/>
-<text x="82" y="130" fill="#e8c27d" font-family="Arial, sans-serif" font-size="22" letter-spacing="8">SOFTWARE ENGINEERING  •  JAVA BACKEND</text>
-<text x="78" y="222" fill="#f7f4ed" font-family="Arial, sans-serif" font-size="76" font-weight="700">BARHAM SALAHADDIN</text>
-<text x="84" y="274" fill="#d4d9e6" font-family="Arial, sans-serif" font-size="28">Building reliable software, one project at a time.</text>
-<path d="M84 300 H520" stroke="#e8bd73" stroke-width="3"/>
+<circle cx="1110" cy="142" r="108" fill="url(#moon)"/><circle cx="1160" cy="104" r="104" fill="#111a2b"/>
+<path d="M0 270 100 205 195 250 330 135 450 250 565 178 690 270 820 190 940 270 1080 145 1200 245 1335 165 1450 245 1600 170V430H0Z" fill="#172238"/>
+<path d="M0 312 115 230 245 300 365 210 500 310 650 226 790 320 930 230 1060 315 1190 220 1330 310 1465 215 1600 300V430H0Z" fill="#080e1a"/>
+<path d="M0 310 Q400 296 800 315 T1600 308V430H0Z" fill="url(#water)"/>
+<path d="M1030 310 Q1110 318 1190 310L1260 430H960Z" fill="#f1c57b" opacity=".12"/>
+<path d="M1050 322 Q1110 335 1170 322 M1025 350 Q1110 365 1195 350 M1000 380 Q1110 394 1220 380" stroke="#e9c27e" stroke-opacity=".28" stroke-width="3" fill="none"/>
+<g fill="#030812"><path d="M0 325 30 230 60 325zM42 325 75 245 108 325zM1450 320 1480 210 1510 320zM1490 320 1530 225 1570 320z"/></g>
+<rect x="0" y="0" width="1600" height="430" fill="#050914" opacity=".12"/>
+<circle cx="142" cy="302" r="75" fill="#050914" stroke="#e8bd75" stroke-width="3"/>
+<circle cx="142" cy="302" r="66" fill="none" stroke="#8f7bc5" stroke-opacity=".45" stroke-width="1.5"/>
+<text x="142" y="323" text-anchor="middle" fill="#f2c879" font-family="monospace" font-size="57" font-weight="bold">&lt;/&gt;</text>
+<text x="252" y="245" fill="#f6f3ed" font-family="Arial,sans-serif" font-size="54" font-weight="700">Barham <tspan fill="#e9bd76">Salahaddin</tspan></text>
+<text x="255" y="292" fill="#ffffff" font-family="Arial,sans-serif" font-size="27">Java Backend Developer in Progress</text>
+<text x="255" y="330" fill="#c8cfdd" font-family="Arial,sans-serif" font-size="20">◆  Software Engineering Student   |   Kurdistan – Iraq</text>
+<text x="255" y="367" fill="#e5e8ef" font-family="Arial,sans-serif" font-size="18">Passionate about building reliable software and growing as a Java Backend Developer.</text>
+<text x="1440" y="110" text-anchor="middle" fill="#f4e5c8" font-family="Georgia,serif" font-style="italic" font-size="25">“Dream Big,</text>
+<text x="1440" y="142" text-anchor="middle" fill="#f4e5c8" font-family="Georgia,serif" font-style="italic" font-size="25">Code Better.”</text>
+<path d="M1380 165 Q1440 135 1500 165" stroke="#e8bd75" stroke-width="2" fill="none"/>
+<g font-family="Arial,sans-serif" font-size="16" text-anchor="middle">
+ <rect x="1090" y="350" width="105" height="44" rx="22" fill="url(#panel)" stroke="#4b5366"/><text x="1142" y="378" fill="#fff">☕ Java</text>
+ <rect x="1205" y="350" width="145" height="44" rx="22" fill="url(#panel)" stroke="#4b5366"/><text x="1277" y="378" fill="#fff">◉ PostgreSQL</text>
+ <rect x="1360" y="350" width="92" height="44" rx="22" fill="url(#panel)" stroke="#4b5366"/><text x="1406" y="378" fill="#fff">◆ Git</text>
+ <rect x="1462" y="350" width="118" height="44" rx="22" fill="url(#panel)" stroke="#4b5366"/><text x="1521" y="378" fill="#fff">● GitHub</text>
+</g>
 </svg>
