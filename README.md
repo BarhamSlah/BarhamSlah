@@ -82,8 +82,8 @@ Study notes and resources for Software Engineering.
 ### 📊 GitHub Stats
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=BarhamSlah&show_icons=true&hide_border=true&bg_color=0D1117&title_color=E6B566&text_color=C9D1D9&icon_color=4C8DFF&rank_icon=github" width="100%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=BarhamSlah&hide_border=true&background=0D1117&ring=E6B566&fire=E6B566&currStreakLabel=E6B566&sideLabels=C9D1D9&dates=8B949E" width="100%" />
+  <img src="assets/stats.svg" width="100%" alt="GitHub statistics" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=BarhamSlah&hide_border=true&background=0D1117&ring=E6B566&fire=E6B566&currStreakLabel=E6B566&sideLabels=C9D1D9&dates=8B949E" width="100%" alt="GitHub contribution streak" />
 </div>
 
 </td>
@@ -92,7 +92,7 @@ Study notes and resources for Software Engineering.
 ### 🌐 Languages
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=BarhamSlah&layout=compact&hide_border=true&bg_color=0D1117&title_color=E6B566&text_color=C9D1D9" width="100%" />
+  <img src="assets/top-langs.svg" width="100%" alt="Most used languages" />
 </div>
 
 </td>
