@@ -3,7 +3,7 @@
   <h1>Barham Salahaddin</h1>
 
   <p>
-    <strong>Software Engineering Student</strong> &nbsp;·&nbsp; Aspiring Java Backend Developer
+    <strong>Software Engineering Student</strong> &nbsp;·&nbsp;  Java Backend Developer
   </p>
 
   <p>
