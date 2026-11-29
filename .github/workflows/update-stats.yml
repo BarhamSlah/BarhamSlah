@@ -4,6 +4,11 @@ on:
   schedule:
     - cron: "0 0 * * *"   # Every day at 00:00 UTC
   workflow_dispatch:        # Allow manual runs
+  push:
+    branches: [main]
+    paths:
+      - scripts/achievements.py
+      - .github/workflows/update-stats.yml
 
 permissions:
   contents: write
@@ -31,10 +36,15 @@ jobs:
           path: assets/top-langs.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
+      - name: Generate achievements card
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/achievements.py BarhamSlah assets/achievements.svg
+
       - name: Commit updated cards
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/stats.svg assets/top-langs.svg
+          git add assets/stats.svg assets/top-langs.svg assets/achievements.svg
           git commit -m "chore: update profile stats cards" || exit 0
           git push

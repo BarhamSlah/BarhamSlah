@@ -94,7 +94,7 @@ My current foundation includes Java, object-oriented programming, SQL, PostgreSQ
 ## GitHub Achievements
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=BarhamSlah&theme=darkhub&no-frame=true&no-bg=true&row=1&column=6&margin-w=8" width="100%" alt="GitHub achievement trophies" />
+  <img src="./assets/achievements.svg" width="100%" alt="GitHub achievement trophies" />
 </div>
 
 ## Currently Learning
