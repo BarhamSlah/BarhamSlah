@@ -82,7 +82,7 @@ My current foundation includes Java, object-oriented programming, SQL, PostgreSQ
 ## Contribution Activity
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=BarhamSlah&bg_color=0d1117&color=c9d1d9&line=e6b566&point=e6b566&area=true&hide_border=true" width="100%" alt="GitHub contribution activity graph" />
+  <img src="https://ghchart.rshah.org/e6b566/BarhamSlah" width="100%" alt="GitHub contribution activity graph" />
 </div>
 
 ## Contribution Streak
