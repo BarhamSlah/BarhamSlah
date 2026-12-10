@@ -2,21 +2,21 @@
 <rect width="840" height="210" rx="10" fill="#0D1117"/>
 <g opacity="1">
 <circle cx="70" cy="78" r="38" fill="none" stroke="#C0C7D0" stroke-width="4"/>
-<text x="70" y="88" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="28" font-weight="700" fill="#C0C7D0">840</text>
+<text x="70" y="88" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="28" font-weight="700" fill="#C0C7D0">842</text>
 <text x="70" y="146" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#C9D1D9">Commits</text>
 <text x="70" y="168" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#8B949E">Silver</text>
 </g>
 <g opacity="1">
-<circle cx="210" cy="78" r="38" fill="none" stroke="#E6B566" stroke-width="4"/>
-<text x="210" y="88" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="28" font-weight="700" fill="#E6B566">25</text>
+<circle cx="210" cy="78" r="38" fill="none" stroke="#C0C7D0" stroke-width="4"/>
+<text x="210" y="88" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="28" font-weight="700" fill="#C0C7D0">24</text>
 <text x="210" y="146" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#C9D1D9">Repositories</text>
-<text x="210" y="168" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#8B949E">Gold</text>
+<text x="210" y="168" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#8B949E">Silver</text>
 </g>
 <g opacity="1">
-<circle cx="350" cy="78" r="38" fill="none" stroke="#C0C7D0" stroke-width="4"/>
-<text x="350" y="88" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="28" font-weight="700" fill="#C0C7D0">4</text>
+<circle cx="350" cy="78" r="38" fill="none" stroke="#CD7F32" stroke-width="4"/>
+<text x="350" y="88" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="28" font-weight="700" fill="#CD7F32">3</text>
 <text x="350" y="146" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#C9D1D9">Languages</text>
-<text x="350" y="168" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#8B949E">Silver</text>
+<text x="350" y="168" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#8B949E">Bronze</text>
 </g>
 <g opacity="0.45">
 <circle cx="490" cy="78" r="38" fill="none" stroke="#30363D" stroke-width="4"/>
